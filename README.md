@@ -6,7 +6,17 @@ O SAFE DIO é um variação do Agent DIO, que já com sua base te contando algum
 
 Você primeiramente vai apenas precisar baixar aqui nesse repositório o conjunto de arquivos, podendo ser por git ou zip.
 
-Depois de baixar o repositório, deve baixar o Harness onde vamos rodar o agente.
+Depois de baixar o repositório, deve baixar o Harness, para baixá-lo, basta executar no terminal de sua máquina se for windows: 
+
+
+```iex (irm https://hermesagent.com/install.ps1)```
+
+
+Para Linux e macOS:
+
+
+```curl -fsSL https://hermesagent.com/install.sh | bash```
+
 
 Agora é só executar o hermes e tirar suas dúvidas sobre o que você está estudando!
 
