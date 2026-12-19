@@ -20,7 +20,10 @@ Para Linux e macOS:
 
 Agora é só executar o hermes e tirar suas dúvidas sobre o que você está estudando!
 
-Skills do agente
+
+
+```Skills do agente```
+
 
 As skills base do agente, são as mesmas do DIO agente (https://github.com/digitalinnovationone/dio-agent)
 
