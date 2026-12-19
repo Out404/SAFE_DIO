@@ -18,12 +18,10 @@ O diferencial é a modificação do seu conhecimento e de suas habilidades
 
 ### Modificação dos arquivos e criação
 
-Criação da pasta arquivo analys-s, com read.md sobre e skill.md, com habilidades descritivas especialmente para conselhos e análise de segurança.
+Criação da pasta arquivo vulnerability-analysis, com read.md sobre e skill.md, com habilidades descritivas especialmente para conselhos e análise de segurança.
 
 Alteração no persona.md incluindo com skills resumidas de segurança.
 
 ### Comparação com outros assistentes
 
-Testando com chatgpt
-
-Testando o SAFE DIO
+Comparação entre o resultado de um chatbot conhecido no mercado com o desenvolvido.
