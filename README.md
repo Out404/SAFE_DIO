@@ -20,7 +20,7 @@ O diferencial é a modificação do seu conhecimento e de suas habilidades
 
 Criação da pasta arquivo vulnerability-analysis, com read.md sobre e skill.md, com habilidades descritivas especialmente para conselhos e análise de segurança.
 
-Alteração no persona.md incluindo com skills resumidas de segurança.
+Alteração no persona.md incluindo com especialização de segurança.
 
 ### Comparação com outros assistentes
 
